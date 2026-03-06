@@ -308,84 +308,154 @@
     </section>
 
     <!-- 3.5. COUNTRY SELECTOR -->
-    <section class="bg-white py-12 border-b border-gray-100">
-        <div class="max-w-4xl mx-auto px-4 md:px-8 text-center">
-            <h3 class="font-display font-black text-xl md:text-2xl text-brand-blueDark mb-3">
-                Select Your Shipping Destination
-            </h3>
-            <p class="text-brand-muted text-sm mb-8">
-                Fast, discreet delivery available to the following regions:
-            </p>
+    <!-- 3.5. COUNTRY SELECTOR PREMIUM -->
+    <section class="bg-gray-50 py-16 border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 md:px-8">
+            <div class="text-center mb-10">
+                <span class="text-brand-blue font-bold tracking-widest uppercase mb-2 block text-xs md:text-sm">Official
+                    Distribution Network</span>
+                <h3 class="font-display font-black text-2xl md:text-3xl text-brand-blueDark mb-4">
+                    Select Your Shipping Destination
+                </h3>
+                <p class="text-brand-muted text-base max-w-2xl mx-auto">
+                    Please select your country below to be redirected to the official encrypted checkout with local
+                    pricing and fast, discreet delivery.
+                </p>
+            </div>
 
-            <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
                 <!-- Norway (NO) -->
                 <a href="https://www.fasttrack37.com/PM7HK3TH/2NZQ8KBX/?uid=43096"
-                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
-                    <div
-                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
-                        <img src="https://flagcdn.com/w160/no.png" alt="Norway Flag" class="w-full h-full object-cover">
+                    class="group flex items-center justify-between p-4 md:p-6 bg-white rounded-2xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,51,153,0.08)] hover:border-brand-blue/30 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 border border-gray-100 bg-gray-50 p-0.5">
+                            <img src="https://flagcdn.com/w160/no.png" alt="Norway Flag"
+                                class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div class="text-left">
+                            <span
+                                class="block font-bold text-brand-blueDark text-base md:text-lg group-hover:text-brand-blue transition-colors">Norway</span>
+                            <span class="text-xs text-brand-muted font-medium flex items-center gap-1 mt-0.5"><i
+                                    class="fa-solid fa-truck-fast text-green-500 text-[10px]"></i> Express
+                                Available</span>
+                        </div>
                     </div>
-                    <span
-                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Norway</span>
+                    <i
+                        class="fa-solid fa-chevron-right text-brand-muted group-hover:text-brand-blue transition-transform group-hover:translate-x-1"></i>
                 </a>
 
                 <!-- Germany (DE) -->
                 <a href="https://www.fasttrack37.com/PM7HK3TH/2NZ8CPZT/?uid=43076"
-                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
-                    <div
-                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
-                        <img src="https://flagcdn.com/w160/de.png" alt="Germany Flag"
-                            class="w-full h-full object-cover">
+                    class="group flex items-center justify-between p-4 md:p-6 bg-white rounded-2xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,51,153,0.08)] hover:border-brand-blue/30 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 border border-gray-100 bg-gray-50 p-0.5">
+                            <img src="https://flagcdn.com/w160/de.png" alt="Germany Flag"
+                                class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div class="text-left">
+                            <span
+                                class="block font-bold text-brand-blueDark text-base md:text-lg group-hover:text-brand-blue transition-colors">Germany</span>
+                            <span class="text-xs text-brand-muted font-medium flex items-center gap-1 mt-0.5"><i
+                                    class="fa-solid fa-truck-fast text-green-500 text-[10px]"></i> Express
+                                Available</span>
+                        </div>
                     </div>
-                    <span
-                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Germany</span>
+                    <i
+                        class="fa-solid fa-chevron-right text-brand-muted group-hover:text-brand-blue transition-transform group-hover:translate-x-1"></i>
                 </a>
 
                 <!-- Switzerland (CH) -->
                 <a href="https://www.fasttrack37.com/PM7HK3TH/2NZ8CPZT/?uid=43076"
-                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
-                    <div
-                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
-                        <img src="https://flagcdn.com/w160/ch.png" alt="Switzerland Flag"
-                            class="w-full h-full object-cover">
+                    class="group flex items-center justify-between p-4 md:p-6 bg-white rounded-2xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,51,153,0.08)] hover:border-brand-blue/30 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 border border-gray-100 bg-gray-50 p-0.5">
+                            <img src="https://flagcdn.com/w160/ch.png" alt="Switzerland Flag"
+                                class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div class="text-left">
+                            <span
+                                class="block font-bold text-brand-blueDark text-base md:text-lg group-hover:text-brand-blue transition-colors">Switzerland</span>
+                            <span class="text-xs text-brand-muted font-medium flex items-center gap-1 mt-0.5"><i
+                                    class="fa-solid fa-truck-fast text-green-500 text-[10px]"></i> Express
+                                Available</span>
+                        </div>
                     </div>
-                    <span
-                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Switzerland</span>
+                    <i
+                        class="fa-solid fa-chevron-right text-brand-muted group-hover:text-brand-blue transition-transform group-hover:translate-x-1"></i>
                 </a>
 
                 <!-- United Kingdom (UK) -->
                 <a href="https://www.fasttrack37.com/PM7HK3TH/2NZDJD6N/?uid=43082"
-                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
-                    <div
-                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
-                        <img src="https://flagcdn.com/w160/gb.png" alt="UK Flag" class="w-full h-full object-cover">
+                    class="group flex items-center justify-between p-4 md:p-6 bg-white rounded-2xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,51,153,0.08)] hover:border-brand-blue/30 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 border border-gray-100 bg-gray-50 p-0.5">
+                            <img src="https://flagcdn.com/w160/gb.png" alt="UK Flag"
+                                class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div class="text-left">
+                            <span
+                                class="block font-bold text-brand-blueDark text-base md:text-lg group-hover:text-brand-blue transition-colors">United
+                                Kingdom</span>
+                            <span class="text-xs text-brand-muted font-medium flex items-center gap-1 mt-0.5"><i
+                                    class="fa-solid fa-truck-fast text-green-500 text-[10px]"></i> Express
+                                Available</span>
+                        </div>
                     </div>
-                    <span class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">UK</span>
+                    <i
+                        class="fa-solid fa-chevron-right text-brand-muted group-hover:text-brand-blue transition-transform group-hover:translate-x-1"></i>
                 </a>
 
                 <!-- Ireland (IE) -->
                 <a href="https://www.fasttrack37.com/PM7HK3TH/2NZDJD6N/?uid=43082"
-                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
-                    <div
-                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
-                        <img src="https://flagcdn.com/w160/ie.png" alt="Ireland Flag"
-                            class="w-full h-full object-cover">
+                    class="group flex items-center justify-between p-4 md:p-6 bg-white rounded-2xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,51,153,0.08)] hover:border-brand-blue/30 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 border border-gray-100 bg-gray-50 p-0.5">
+                            <img src="https://flagcdn.com/w160/ie.png" alt="Ireland Flag"
+                                class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div class="text-left">
+                            <span
+                                class="block font-bold text-brand-blueDark text-base md:text-lg group-hover:text-brand-blue transition-colors">Ireland</span>
+                            <span class="text-xs text-brand-muted font-medium flex items-center gap-1 mt-0.5"><i
+                                    class="fa-solid fa-truck-fast text-green-500 text-[10px]"></i> Express
+                                Available</span>
+                        </div>
                     </div>
-                    <span
-                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Ireland</span>
+                    <i
+                        class="fa-solid fa-chevron-right text-brand-muted group-hover:text-brand-blue transition-transform group-hover:translate-x-1"></i>
                 </a>
 
                 <!-- Denmark (DK) -->
                 <a href="https://www.fasttrack37.com/PM7HK3TH/2NZMGRTP/?uid=43092"
-                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
-                    <div
-                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
-                        <img src="https://flagcdn.com/w160/dk.png" alt="Denmark Flag"
-                            class="w-full h-full object-cover">
+                    class="group flex items-center justify-between p-4 md:p-6 bg-white rounded-2xl border border-gray-200 shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,51,153,0.08)] hover:border-brand-blue/30 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden shadow-sm flex-shrink-0 border border-gray-100 bg-gray-50 p-0.5">
+                            <img src="https://flagcdn.com/w160/dk.png" alt="Denmark Flag"
+                                class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div class="text-left">
+                            <span
+                                class="block font-bold text-brand-blueDark text-base md:text-lg group-hover:text-brand-blue transition-colors">Denmark</span>
+                            <span class="text-xs text-brand-muted font-medium flex items-center gap-1 mt-0.5"><i
+                                    class="fa-solid fa-truck-fast text-green-500 text-[10px]"></i> Express
+                                Available</span>
+                        </div>
                     </div>
-                    <span
-                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Denmark</span>
+                    <i
+                        class="fa-solid fa-chevron-right text-brand-muted group-hover:text-brand-blue transition-transform group-hover:translate-x-1"></i>
                 </a>
+            </div>
+
+            <div
+                class="mt-8 flex flex-col md:flex-row items-center justify-center gap-2 md:gap-4 text-xs text-gray-500 font-medium bg-white py-3 px-6 rounded-full shadow-sm max-w-fit mx-auto border border-gray-100">
+                <i class="fa-solid fa-lock text-brand-blue"></i>
+                <span>All transactions are protected by 256-bit SSL encryption</span>
             </div>
         </div>
     </section>
