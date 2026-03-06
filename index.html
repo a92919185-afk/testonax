@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testonax® Men's Vitality Complex | Support Natural Energy & Strength</title>
+    <meta name="title" content="Testonax® Men's Vitality Complex">
+    <meta name="description"
+        content="Restore your daily drive with Testonax. The natural vitality and hormone balance support for men over 40 in the UK, Denmark, Norway, and Switzerland.">
+    <meta name="keywords"
+        content="testonax, male vitality, testosterone support, men over 40 supplement, natural hormone balance, daily men's energy, UK testosterone supplement, male stamina">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Testonax Official">
+
+    <!-- Meta SEO -->
+    <link rel="canonical" href="https://testonax.vercel.app/" />
+    <meta property="og:type" content="product">
+    <meta property="og:url" content="https://testonax.vercel.app/">
+    <meta property="og:title" content="Testonax® Men's Vitality Complex">
+    <meta property="og:description"
+        content="Feel like yourself again. The daily supplement for men who want their energy, strength, and confidence back.">
+    <meta property="og:site_name" content="Testonax">
+
+    <script type="application/ld+json">
+    [{
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "name": "Testonax Men's Vitality Complex",
+        "description": "Natural support for male vitality, hormone balance, and daily energy. Specially formulated for men over 40.",
+        "brand": {"@type": "Brand", "name": "Testonax"},
+        "sku": "TX-VITAL-01",
+        "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "GBP",
+            "lowPrice": "36.65",
+            "highPrice": "109.95",
+            "availability": "https://schema.org/InStock"
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "12540"
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "Is Testonax safe to take daily?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Testonax is made with natural, non-prescription ingredients. It is designed for daily use to safely support your body's natural vitality."}},
+            {"@type": "Question", "name": "How quickly will I feel the effects?", "acceptedAnswer": {"@type": "Answer", "text": "Many men report a difference in their energy levels within the first two weeks. For optimal physical and stamina results, we recommend consistent use for 60 to 90 days."}},
+            {"@type": "Question", "name": "How do I take Testonax?", "acceptedAnswer": {"@type": "Answer", "text": "Simply take 2 capsules daily. For better absorption, consume them with a meal and a full glass of water."}},
+            {"@type": "Question", "name": "Do I need a prescription to order?", "acceptedAnswer": {"@type": "Answer", "text": "No. Testonax is a natural dietary supplement, not a synthetic medicine or steroid. You can order it directly and discreetly online."}},
+            {"@type": "Question", "name": "Are there any hidden side effects?", "acceptedAnswer": {"@type": "Answer", "text": "Testonax is formulated with clean, clinically backed botanical extracts to avoid aggressive side effects. However, if you are currently taking prescription medication, consult your doctor."}},
+            {"@type": "Question", "name": "Where do you ship to?", "acceptedAnswer": {"@type": "Answer", "text": "We provide fast, secure, and discreet shipping to the United Kingdom, Ireland, Denmark, Norway, Switzerland, and other European countries."}},
+            {"@type": "Question", "name": "Is there a money-back guarantee?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We offer a full 60-Day Satisfaction Guarantee. If you are not completely satisfied with your newly restored energy, you can return your order for a refund."}}
+        ]
+    }]
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Montserrat', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            blueDark: '#0a192f',
+                            blue: '#003399',
+                            blueHover: '#002266',
+                            red: '#cc0000',
+                            yellow: '#fccc0a',
+                            bg: '#f8fafc',
+                            text: '#334155',
+                            muted: '#64748b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #334155;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 25, 47, 0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 5vh;
+            backdrop-filter: blur(5px);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .faq-item .faq-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease-in-out;
+        }
+
+        .faq-item.open .faq-body {
+            max-height: 500px;
+        }
+
+        .faq-item .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        .btn-cta {
+            background: #003399;
+            color: #ffffff;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn-cta:hover {
+            background: #002266;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 51, 153, 0.3);
+        }
+
+        .feature-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 51, 153, 0.08);
+        }
+
+        #sticky-cta-mobile {
+            display: none;
+        }
+
+        @media (max-width:768px) {
+            #sticky-cta-mobile {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-brand-bg">
+
+    <!-- 1. ALERT BAR -->
+    <div
+        class="bg-brand-blueDark text-white py-2.5 text-center text-xs md:text-sm font-semibold tracking-wide uppercase">
+        <div class="max-w-6xl mx-auto px-4 flex items-center justify-center gap-4 md:gap-8 flex-wrap">
+            <span><i class="fa-solid fa-box-open mr-1.5 text-brand-yellow"></i> Discreet Shipping</span>
+            <span class="hidden md:inline text-gray-500">|</span>
+            <span><i class="fa-solid fa-shield-cat mr-1.5 text-brand-yellow"></i> 60-Day Guarantee</span>
+            <span class="hidden md:inline text-gray-500">|</span>
+            <span><i class="fa-solid fa-bolt mr-1.5 text-brand-yellow"></i> 100% Natural Formula</span>
+        </div>
+    </div>
+
+    <!-- 2. NAVBAR -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between h-20">
+            <div class="flex items-center gap-2">
+                <span class="font-display font-black text-2xl tracking-tighter text-brand-blueDark">
+                    TEST<span class="text-brand-blue">♂</span>NAX
+                </span>
+            </div>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#benefits" class="text-sm font-semibold text-brand-text hover:text-brand-blue transition">How
+                    it Works</a>
+                <a href="#features"
+                    class="text-sm font-semibold text-brand-text hover:text-brand-blue transition">Ingredients</a>
+                <a href="#reviews"
+                    class="text-sm font-semibold text-brand-text hover:text-brand-blue transition">Reviews</a>
+                <a href="#faq" class="text-sm font-semibold text-brand-text hover:text-brand-blue transition">FAQ</a>
+            </div>
+            <a href="#checkout" class="btn-cta px-6 py-3 text-sm uppercase">
+                Secure Your Supply
+            </a>
+        </div>
+    </nav>
+
+    <!-- 3. HERO SECTION -->
+    <section class="bg-white overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-14 md:py-24 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+
+                <!-- Text Column -->
+                <div class="flex-1 text-center lg:text-left order-1">
+                    <p class="text-brand-blue font-bold tracking-widest uppercase mb-4 text-xs md:text-sm">
+                        <i class="fa-solid fa-star text-brand-yellow mr-1"></i> Bestselling Vitality Complex
+                    </p>
+                    <h1
+                        class="font-display text-[2.5rem] md:text-5xl lg:text-6xl font-black leading-[1.05] mb-6 text-brand-blueDark break-words">
+                        Support Your <br class="hidden md:block">
+                        <span class="text-brand-blue">Natural Testosterone</span> <br class="hidden md:block">
+                        Levels & Feel Energized
+                    </h1>
+
+                    <!-- Mobile Image -->
+                    <div class="block lg:hidden w-full max-w-[340px] mx-auto my-8 relative">
+                        <img src="https://images.unsplash.com/photo-1549476464-37392f717541?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Male Vitality Support Testonax"
+                            class="w-full h-auto rounded-2xl shadow-2xl object-cover aspect-[4/5]">
+                        <!-- Discount Badge -->
+                        <div
+                            class="absolute -bottom-4 -right-4 bg-brand-yellow text-brand-blueDark font-black text-sm uppercase px-4 py-2 rounded-full shadow-lg transform rotate-3">
+                            Save 46% Today!
+                        </div>
+                    </div>
+
+                    <p
+                        class="text-brand-text text-lg md:text-xl leading-relaxed mb-4 max-w-xl mx-auto lg:mx-0 font-medium">
+                        The daily supplement for men over 40 who want to restore their physical strength, daily drive,
+                        and confidence.
+                    </p>
+                    <p class="text-brand-muted text-base leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
+                        No aggressive chemicals. No hyper-masculine "alpha" marketing. Just functional science to help
+                        you feel like yourself again.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start mb-8">
+                        <a href="#checkout"
+                            class="btn-cta w-full sm:w-auto text-lg px-10 py-5 shadow-xl uppercase tracking-wider rounded-lg">
+                            Regain Your Performance <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Desktop Image -->
+                <div
+                    class="hidden lg:flex flex-shrink-0 order-2 items-center justify-center w-full lg:w-[500px] relative z-20">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1549476464-37392f717541?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Natural Support for Male Performance"
+                            class="w-full h-auto rounded-3xl shadow-[0_20px_50px_rgba(0,0,0,0.15)] object-cover aspect-[4/5]">
+
+                        <div
+                            class="absolute -bottom-6 -right-6 bg-brand-yellow text-brand-blueDark font-black text-sm uppercase px-6 py-3 rounded-full shadow-xl transform rotate-3 border-4 border-white">
+                            Save up to 46% Today
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust Strip -->
+        <div class="bg-brand-bg border-y border-gray-200 py-6">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-sm">
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center mb-1">
+                        <i class="fa-solid fa-shield-halved text-brand-blue text-lg"></i>
+                    </div>
+                    <p class="font-bold text-brand-blueDark">60-Day Guarantee</p>
+                    <p class="text-xs text-brand-muted">Risk-free trial</p>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center mb-1">
+                        <i class="fa-solid fa-box-open text-brand-blue text-lg"></i>
+                    </div>
+                    <p class="font-bold text-brand-blueDark">Discreet Shipping</p>
+                    <p class="text-xs text-brand-muted">Blank outer packaging</p>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center mb-1">
+                        <i class="fa-solid fa-flask text-brand-blue text-lg"></i>
+                    </div>
+                    <p class="font-bold text-brand-blueDark">Pure Ingredients</p>
+                    <p class="text-xs text-brand-muted">Scientifically formulated</p>
+                </div>
+                <div class="flex flex-col items-center gap-2">
+                    <div class="w-10 h-10 rounded-full bg-brand-blue/10 flex items-center justify-center mb-1">
+                        <i class="fa-solid fa-lock text-brand-blue text-lg"></i>
+                    </div>
+                    <p class="font-bold text-brand-blueDark">Secure Checkout</p>
+                    <p class="text-xs text-brand-muted">256-bit encryption</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3.5. COUNTRY SELECTOR -->
+    <section class="bg-white py-12 border-b border-gray-100">
+        <div class="max-w-4xl mx-auto px-4 md:px-8 text-center">
+            <h3 class="font-display font-black text-xl md:text-2xl text-brand-blueDark mb-3">
+                Select Your Shipping Destination
+            </h3>
+            <p class="text-brand-muted text-sm mb-8">
+                Fast, discreet delivery available to the following regions:
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 md:gap-6">
+                <!-- Norway (NO) -->
+                <a href="https://www.fasttrack37.com/PM7HK3TH/2NZQ8KBX/?uid=43096"
+                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div
+                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
+                        <img src="https://flagcdn.com/w160/no.png" alt="Norway Flag" class="w-full h-full object-cover">
+                    </div>
+                    <span
+                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Norway</span>
+                </a>
+
+                <!-- Germany (DE) -->
+                <a href="https://www.fasttrack37.com/PM7HK3TH/2NZ8CPZT/?uid=43076"
+                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div
+                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
+                        <img src="https://flagcdn.com/w160/de.png" alt="Germany Flag"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <span
+                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Germany</span>
+                </a>
+
+                <!-- Switzerland (CH) -->
+                <a href="https://www.fasttrack37.com/PM7HK3TH/2NZ8CPZT/?uid=43076"
+                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div
+                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
+                        <img src="https://flagcdn.com/w160/ch.png" alt="Switzerland Flag"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <span
+                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Switzerland</span>
+                </a>
+
+                <!-- United Kingdom (UK) -->
+                <a href="https://www.fasttrack37.com/PM7HK3TH/2NZDJD6N/?uid=43082"
+                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div
+                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
+                        <img src="https://flagcdn.com/w160/gb.png" alt="UK Flag" class="w-full h-full object-cover">
+                    </div>
+                    <span class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">UK</span>
+                </a>
+
+                <!-- Ireland (IE) -->
+                <a href="https://www.fasttrack37.com/PM7HK3TH/2NZDJD6N/?uid=43082"
+                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div
+                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
+                        <img src="https://flagcdn.com/w160/ie.png" alt="Ireland Flag"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <span
+                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Ireland</span>
+                </a>
+
+                <!-- Denmark (DK) -->
+                <a href="https://www.fasttrack37.com/PM7HK3TH/2NZMGRTP/?uid=43092"
+                    class="group flex flex-col items-center gap-3 w-[100px] p-4 rounded-xl border-2 border-transparent hover:border-brand-blue hover:bg-brand-blue/5 transition-all duration-300 pointer-events-auto cursor-pointer">
+                    <div
+                        class="w-14 h-14 rounded-full overflow-hidden shadow-md group-hover:shadow-lg transition flex-shrink-0 border border-gray-100 relative bg-brand-bg">
+                        <img src="https://flagcdn.com/w160/dk.png" alt="Denmark Flag"
+                            class="w-full h-full object-cover">
+                    </div>
+                    <span
+                        class="font-bold text-brand-blueDark text-sm group-hover:text-brand-blue transition">Denmark</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SOCIAL PROOF STRIP -->
+    <section class="bg-brand-blueDark text-white py-12">
+        <div class="max-w-5xl mx-auto px-4 md:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-white/10">
+                <div class="px-2">
+                    <p class="font-display text-3xl md:text-4xl font-extrabold text-brand-yellow mb-2">12,500+</p>
+                    <p class="text-sm text-gray-300 font-medium">Verified Buyers</p>
+                </div>
+                <div class="px-2">
+                    <p class="font-display text-3xl md:text-4xl font-extrabold text-brand-yellow mb-2">4.8/5</p>
+                    <p class="text-sm text-gray-300 font-medium">Average Rating</p>
+                </div>
+                <div class="px-2">
+                    <p class="font-display text-3xl md:text-4xl font-extrabold text-brand-yellow mb-2">89%</p>
+                    <p class="text-sm text-gray-300 font-medium">Report More Energy</p>
+                </div>
+                <div class="px-2">
+                    <p class="font-display text-3xl md:text-4xl font-extrabold text-brand-yellow mb-2">100%</p>
+                    <p class="text-sm text-gray-300 font-medium">Natural Formula</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. BENEFITS / LEADING CHOICE -->
+    <section class="bg-white py-20" id="benefits">
+        <div class="max-w-4xl mx-auto px-4 md:px-8 text-center">
+            <p class="text-brand-red font-bold tracking-widest uppercase mb-4 text-sm">Masculine Vitality Redefined</p>
+            <h2 class="font-display text-[2rem] md:text-[2.5rem] font-black text-brand-blueDark mb-6 leading-tight">
+                Why Thousands of Men Are Supporting Their Hormone Balance
+            </h2>
+            <p class="text-brand-text text-lg md:text-xl max-w-3xl mx-auto leading-relaxed mb-6 font-medium">
+                As men age past 35, it's very common to experience a dip in energy, physical strength, and daily
+                motivation. It's not a lack of ambition—it's biology. Testonax® was engineered to fight back.
+            </p>
+            <p class="text-brand-muted text-base max-w-2xl mx-auto mb-8">
+                Unlike synthetic performance enhancers that cause extreme spikes and side effects, Testonax takes a
+                sustainable approach. Two capsules a day safely support your body's natural baseline, ensuring you stay
+                active, confident, and entirely functional in your career and relationship.
+            </p>
+            <div
+                class="inline-flex items-center gap-2 bg-brand-yellow text-brand-blueDark font-bold text-sm px-6 py-2.5 rounded-full shadow-sm border border-yellow-400">
+                <i class="fa-solid fa-check-circle"></i> Best choice for active men in the UK & Europe
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FEATURES GRID -->
+    <section class="bg-brand-bg py-20" id="features">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl md:text-4xl font-black text-brand-blueDark mb-4">
+                    The Smart Way to Regain Your Performance
+                </h2>
+                <p class="text-brand-muted max-w-2xl mx-auto text-lg">
+                    Real vitality comes from balance, not "miracle" hacks. Here is what Testonax does inside your body.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div
+                    class="feature-card bg-white rounded-2xl p-8 shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-brand-blue/10 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-bolt text-brand-blue text-2xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-brand-blueDark text-xl mb-3">Energy That Lasts All Day</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">Stop relying on coffee to survive the afternoon.
+                        Testonax supports your metabolism to provide clean, consistent energy from morning until night.
+                    </p>
+                </div>
+
+                <div
+                    class="feature-card bg-white rounded-2xl p-8 shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-brand-blue/10 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-dumbbell text-brand-blue text-2xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-brand-blueDark text-xl mb-3">Strength & Stamina Support</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">Built for men who want to stay active. Whether
+                        at the gym or playing with your kids, maintain your physical strength without exhaustion.</p>
+                </div>
+
+                <div
+                    class="feature-card bg-white rounded-2xl p-8 shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-brand-blue/10 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-fire-flame-curved text-brand-blue text-2xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-brand-blueDark text-xl mb-3">Restore Your Daily Drive</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">Reinvigorate the passion, focus, and drive that
+                        defines functional masculinity. Feel mentally sharp and physically motivated again.</p>
+                </div>
+
+                <div
+                    class="feature-card bg-white rounded-2xl p-8 shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-brand-red/10 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-dna text-brand-red text-2xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-brand-blueDark text-xl mb-3">Natural Hormone Balance</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">No aggressive synthetic hormones. Formulated to
+                        safely stimulate and support your body's own natural hormone production lines.</p>
+                </div>
+
+                <div
+                    class="feature-card bg-white rounded-2xl p-8 shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-brand-red/10 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-leaf text-brand-red text-2xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-brand-blueDark text-xl mb-3">Pure, Clean Formula</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">We respect our European customers. Testonax
+                        contains verifiable, natural botanical ingredients with absolutely zero hidden proprietary
+                        blends.</p>
+                </div>
+
+                <div
+                    class="feature-card bg-white rounded-2xl p-8 shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                    <div class="w-14 h-14 rounded-full bg-brand-red/10 flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-clock text-brand-red text-2xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-brand-blueDark text-xl mb-3">Simple Daily Routine</h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">Integrates perfectly into a busy professional's
+                        life. Just take 2 capsules each morning—a 10-second habit for long-term vitality.</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-16">
+                <a href="#checkout" class="btn-cta px-12 py-5 text-lg uppercase shadow-xl rounded-lg">
+                    Reclaim Your Vitality Now <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. REVIEWS -->
+    <section class="bg-white py-20" id="reviews">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <h2 class="font-display text-3xl md:text-4xl font-black text-brand-blueDark text-center mb-4">
+                Tested by Real Men. Proven by Results.
+            </h2>
+            <p class="text-brand-muted text-center max-w-2xl mx-auto mb-16 text-lg">
+                Discover why professionals across Denmark, the UK, Norway, and Switzerland rely on Testonax.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- Persona 1: Lars -->
+                <div class="bg-brand-bg rounded-2xl p-8 border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-brand-blue/10 text-4xl"></i>
+                    <div class="flex text-brand-yellow text-lg mb-4">★★★★★</div>
+                    <h4 class="font-bold text-brand-blueDark mb-2">"I just want my energy back."</h4>
+                    <p class="text-brand-text text-sm leading-relaxed italic mb-6">
+                        "As an engineer, I sit most of the day. In my mid-40s, I hit a massive wall of constant fatigue.
+                        Since taking Testonax, I'm finally breaking through it. I don't feel jittery—I just feel like a
+                        younger, more resilient version of myself."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-blue flex items-center justify-center text-white font-bold">
+                            L</div>
+                        <div>
+                            <p class="font-bold text-brand-blueDark text-sm">Lars, 46</p>
+                            <p class="text-[11px] text-brand-muted uppercase tracking-wider">Denmark • Verified Buyer
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Persona 2: David -->
+                <div class="bg-brand-bg rounded-2xl p-8 border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-brand-blue/10 text-4xl"></i>
+                    <div class="flex text-brand-yellow text-lg mb-4">★★★★★</div>
+                    <h4 class="font-bold text-brand-blueDark mb-2">"Better focus and confidence."</h4>
+                    <p class="text-brand-text text-sm leading-relaxed italic mb-6">
+                        "Work stress was killing my confidence and my drive at home. I was skeptical of supplements, but
+                        Testonax feels different. It gave me the mental clarity I needed at work and restored my passion
+                        in my personal life. Highly recommended."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-blue flex items-center justify-center text-white font-bold">
+                            D</div>
+                        <div>
+                            <p class="font-bold text-brand-blueDark text-sm">David, 41</p>
+                            <p class="text-[11px] text-brand-muted uppercase tracking-wider">United Kingdom • Verified
+                                Buyer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Persona 3: Patrick -->
+                <div class="bg-brand-bg rounded-2xl p-8 border border-gray-100 relative">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-6 text-brand-blue/10 text-4xl"></i>
+                    <div class="flex text-brand-yellow text-lg mb-4">★★★★★</div>
+                    <h4 class="font-bold text-brand-blueDark mb-2">"Back in the gym, feeling strong."</h4>
+                    <p class="text-brand-text text-sm leading-relaxed italic mb-6">
+                        "I used to struggle to recover after casual workouts. At 50, I thought it was over. Testonax
+                        helped me find that missing gear. I feel stronger, my stamina is back up, and I can actually
+                        maintain an active lifestyle without feeling destroyed."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-full bg-brand-blue flex items-center justify-center text-white font-bold">
+                            P</div>
+                        <div>
+                            <p class="font-bold text-brand-blueDark text-sm">Patrick, 50</p>
+                            <p class="text-[11px] text-brand-muted uppercase tracking-wider">Ireland • Verified Buyer
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FAQ SECTION -->
+    <section class="bg-brand-bg py-20" id="faq">
+        <div class="max-w-4xl mx-auto px-4 md:px-8">
+            <h2 class="font-display text-3xl md:text-4xl font-black text-brand-blueDark text-center mb-12">
+                Frequently Asked Questions
+            </h2>
+            <div
+                class="space-y-0 divide-y divide-gray-200 border border-gray-200 rounded-2xl overflow-hidden bg-white shadow-sm">
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">Is Testonax safe to take
+                            daily?</h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">Yes. Testonax is made with 100% natural ingredients without synthetic
+                            chemicals or dangerous stimulants. It is specifically designed for long-term daily use to
+                            safely support and maintain your body's natural hormone balance and energy levels.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">How quickly will I feel
+                            the effects?</h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">While every man's body is different, many users report feeling a noticeable
+                            reduction in mid-day fatigue within the first 10 to 14 days. For optimal physical
+                            improvements, increased strength, and deeply restored vitality, it typically requires 4 to 8
+                            weeks of consistent daily supplementation.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">How do I take Testonax?
+                        </h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">The recommended dosage is 2 capsules per day. For the absolute best absorption
+                            into your system, we suggest taking them in the morning alongside breakfast and a large
+                            glass of water.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">Are there any side
+                            effects?</h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">Because Testonax relies on premium botanical extracts and cleanly sourced
+                            vitamins, it is exceptionally well-tolerated by healthy adult men and avoids the severe side
+                            effects found in synthetic performance enhancers. However, if you have a pre-existing
+                            medical condition, please consult your physician before starting.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">Do I need a prescription
+                            to order?</h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">No prescription is necessary. Testonax is a natural dietary supplement
+                            classified as a wellness product, meaning it does not contain regulated steroids or
+                            restricted drugs. You can purchase it securely online.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">Does it really help with
+                            physical strength and motivation?</h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">Yes. Physical weakness and low motivation frequently stem from declining
+                            testosterone levels as men age. By targeting the root nutritional and hormonal baseline,
+                            Testonax provides the scaffolding your body needs to rebuild strength, endurance, and that
+                            feeling of masculine confidence.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="flex items-center justify-between px-6 md:px-8 py-6 hover:bg-gray-50 transition">
+                        <h3 class="font-bold text-brand-blueDark text-[15px] md:text-base pr-4">What if I'm not
+                            satisfied with the results?</h3>
+                        <span class="faq-icon text-brand-blue font-light text-2xl leading-none flex-shrink-0">+</span>
+                    </div>
+                    <div
+                        class="faq-body bg-brand-bg px-6 md:px-8 text-sm text-brand-text leading-relaxed border-t border-gray-100">
+                        <div class="py-5">We protect your investment with a 60-Day Money-Back Guarantee. If you use
+                            Testonax as directed and do not feel a noticeable improvement in your energy or vitality,
+                            simply reach out to our dedicated support team to return your order for a full refund.</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. SEO TEXT BLOCK (Hidden content for crawling/authority) -->
+    <section class="bg-white py-16 border-t border-gray-200 text-[15px] text-brand-text leading-relaxed">
+        <div class="max-w-5xl mx-auto px-4 md:px-8 space-y-8">
+            <div>
+                <h1 class="font-display text-2xl font-black text-brand-blueDark mb-4">Testonax: Male Vitality Complex &
+                    Testosterone Support</h1>
+                <p><strong>Testonax</strong> is an advanced, science-formulated <strong>male vitality
+                        supplement</strong> designed exclusively for adult men aiming to safely and naturally support
+                    their <strong>testosterone levels</strong>. As men enter their 30s, 40s, and beyond, biological
+                    shifts can dramatically decrease day-to-day energy, reduce stamina, and impact overall masculine
+                    confidence. Testonax was developed to combat these age-related symptoms by providing a robust, daily
+                    nutritional foundation.</p>
+            </div>
+
+            <div>
+                <h2 class="font-display text-xl font-bold text-brand-blueDark mb-3">Why Men Choose Testonax for Daily
+                    Energy</h2>
+                <p>Unlike aggressive muscle-building steroids or "miracle" formulas that rely on extreme chemical
+                    spikes, the <strong>Testonax formula</strong> champions natural, sustainable <strong>hormone
+                        balance</strong>. By taking two capsules daily as part of your routine, you initiate a process
+                    that nurtures your body’s baseline. This helps in overcoming mid-day fatigue, restoring physical
+                    strength, and rejuvenating the deeply ingrained drive that men require to thrive in demanding
+                    careers and active lifestyles.</p>
+            </div>
+
+            <div>
+                <h2 class="font-display text-xl font-bold text-brand-blueDark mb-3">Natural Ingredients & Strict Quality
+                    Standards</h2>
+                <p>When searching for a trustworthy <strong>testosterone supplement</strong> in Europe (including the
+                    UK, Denmark, Norway, and Switzerland), safety and ingredient purity must come first. Testonax
+                    contains no hidden proprietary blends or synthetic fillers. Each capsule delivers clean,
+                    bioavailable botanical extracts proven to invigorate male performance. We maintain rigorous Good
+                    Manufacturing Practice (GMP) protocols to ensure what is on the label is exactly what is in the
+                    bottle, ensuring an effective, premium <strong>men's health supplement</strong>.</p>
+            </div>
+
+            <div>
+                <h2 class="font-display text-xl font-bold text-brand-blueDark mb-3">Supporting Functional Masculinity
+                </h2>
+                <p>The concept of "functional masculinity" is the core philosophy behind Testonax. We understand that
+                    modern men do not need cartoonish "alpha male" marketing; they need tangible results. They need
+                    enough <strong>stamina</strong> to excel at work, enough <strong>energy</strong> to enjoy life with
+                    their partners, and the <strong>strength</strong> to stay fit. Testonax provides holistic
+                    physiological support to help you feel like yourself again, ensuring you can tackle daily challenges
+                    with renewed vigor and focus.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FOOTER & MODALS -->
+    <footer class="bg-brand-blueDark text-gray-400">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-12">
+
+            <div
+                class="flex flex-col md:flex-row items-center justify-between gap-6 mb-10 border-b border-white/10 pb-8">
+                <div class="font-display font-black text-2xl tracking-tighter text-white">
+                    TEST<span class="text-brand-blue font-light">♂</span>NAX
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 text-sm font-medium">
+                    <button onclick="openModal('termsModal')" class="hover:text-white transition">Terms of
+                        Service</button>
+                    <button onclick="openModal('privacyModal')" class="hover:text-white transition">Privacy
+                        Policy</button>
+                    <button onclick="openModal('returnsModal')" class="hover:text-white transition">Returns
+                        Policy</button>
+                </div>
+            </div>
+
+            <div class="text-center text-xs text-brand-muted leading-relaxed max-w-4xl mx-auto space-y-4">
+                <p>The statements on this website have not been evaluated by the European Medicines Agency (EMA), the
+                    Food Standards Agency, or the FDA. This product is not intended to diagnose, treat, cure, or prevent
+                    any disease. The information provided on this site is for informational purposes only and is not
+                    intended as a substitute for advice from your physician or other health care professional.</p>
+                <p>Testimonials, results, and opinions are individual and may not be typical. Experiences may vary based
+                    on diet, lifestyle, and physiological differences.</p>
+                <p class="text-[10px] uppercase font-bold text-gray-500 pt-4 mt-4 border-t border-white/5 inline-block">
+                    Advertising Disclosure & Distributor Notice: This website operates as an independent advertising
+                    channel and promotional distributor, not the direct manufacturer of Testonax. All sales, logistics,
+                    and product liability are handled by the official merchant. We receive referral compensation for
+                    purchases made through the links on this website.
+                </p>
+            </div>
+
+            <div class="mt-8 text-center text-xs text-gray-600">
+                &copy; 2025 Testonax Marketing Network. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALS -->
+    <div id="termsModal" class="modal px-4">
+        <div
+            class="bg-white rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col shadow-2xl relative overflow-hidden">
+            <div class="p-6 border-b border-gray-100 flex justify-between items-center bg-gray-50">
+                <h3 class="font-display font-bold text-xl text-brand-blueDark">Terms of Service</h3>
+                <button onclick="closeModals()" class="text-gray-400 hover:text-brand-red transition text-2xl"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="p-6 md:p-8 overflow-y-auto text-sm text-brand-text leading-relaxed space-y-4">
+                <p><strong>1. Acceptance of Terms:</strong> By accessing and purchasing from this marketing portal for
+                    Testonax, you agree to comply with these terms. You must be at least 18 years of age to purchase.
+                </p>
+                <p><strong>2. Product Use:</strong> Testonax is a natural dietary supplement, not a medication. It
+                    should be used only as directed on the label. Always consult a healthcare provider before beginning
+                    any new supplement regimen.</p>
+                <p><strong>3. Order Processing & Liability:</strong> This website acts strictly as an advertisement hub.
+                    All transactions, order fulfillment, and customer support are processed securely on the official
+                    manufacturer's encrypted checkout page.</p>
+                <p><strong>4. Intellectual Property:</strong> All text, branding, and images used on this site are
+                    legally protected. Unauthorized duplication of copy or design elements will result in DMCA takedown
+                    actions.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="privacyModal" class="modal px-4">
+        <div
+            class="bg-white rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col shadow-2xl relative overflow-hidden">
+            <div class="p-6 border-b border-gray-100 flex justify-between items-center bg-gray-50">
+                <h3 class="font-display font-bold text-xl text-brand-blueDark">Privacy Policy (GDPR Compliant)</h3>
+                <button onclick="closeModals()" class="text-gray-400 hover:text-brand-red transition text-2xl"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="p-6 md:p-8 overflow-y-auto text-sm text-brand-text leading-relaxed space-y-4">
+                <p><strong>1. Data Collection:</strong> We prioritize your privacy. We collect minimal non-personally
+                    identifiable information through standard analytics pixels to improve our advertising efficacy.</p>
+                <p><strong>2. Checkout Security:</strong> We do not collect, store, or process your credit card
+                    information. When you click to buy, you are securely transferred to the official merchant's PCI-DSS
+                    compliant checkout system.</p>
+                <p><strong>3. Use of Cookies:</strong> This website uses cookies to track referral traffic and attribute
+                    affiliate sales correctly. By using this site, you consent to our use of vital tracking
+                    technologies.</p>
+                <p><strong>4. Your Rights:</strong> As a resident of Europe/UK, you have the right under GDPR to request
+                    data deletion regarding your tracking data. Contact the official merchant for complete data erasure
+                    regarding your financial purchases.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="returnsModal" class="modal px-4">
+        <div
+            class="bg-white rounded-2xl w-full max-w-2xl max-h-[85vh] flex flex-col shadow-2xl relative overflow-hidden">
+            <div class="p-6 border-b border-gray-100 flex justify-between items-center bg-gray-50">
+                <h3 class="font-display font-bold text-xl text-brand-blueDark">Returns & 60-Day Guarantee</h3>
+                <button onclick="closeModals()" class="text-gray-400 hover:text-brand-red transition text-2xl"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="p-6 md:p-8 overflow-y-auto text-sm text-brand-text leading-relaxed space-y-4">
+                <p><strong>60-Day Satisfaction Guarantee:</strong> We stand fully behind the quality of Testonax. If you
+                    use the supplement as directed for 60 days and are entirely unsatisfied with your energy levels, you
+                    are eligible for a refund.</p>
+                <p><strong>How to Return:</strong> Returns must be initiated directly with the official merchant using
+                    the contact information provided in your purchase confirmation email. Do not attempt to return
+                    products directly to this advertising website.</p>
+                <p><strong>Restocking & Shipping:</strong> Original shipping costs are strictly non-refundable. Returned
+                    packages may be subject to a minor processing fee determined by the official merchant's terms.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Sticky CTA -->
+    <div id="sticky-cta-mobile"
+        class="fixed bottom-0 left-0 right-0 z-50 bg-white p-3 shadow-[0_-10px_20px_rgba(0,0,0,0.05)] border-t border-gray-100">
+        <a href="#checkout" class="btn-cta w-full py-4 rounded-xl text-[15px] uppercase tracking-wide">
+            Restore Your Energy Now <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+        </a>
+    </div>
+
+    <script>
+        function toggleFaq(el) {
+            const isOpen = el.classList.contains('open');
+            document.querySelectorAll('.faq-item.open').forEach(item => item.classList.remove('open'));
+            if (!isOpen) el.classList.add('open');
+        }
+        function openModal(id) { document.getElementById(id).classList.add('active'); }
+        function closeModals() { document.querySelectorAll('.modal.active').forEach(m => m.classList.remove('active')); }
+        document.querySelectorAll('.modal').forEach(modal => {
+            modal.addEventListener('click', function (e) { if (e.target === this) closeModals(); });
+        });
+
+        // Modal Escape Key
+        document.addEventListener('keydown', function (event) {
+            if (event.key === "Escape") { closeModals(); }
+        });
+    </script>
+</body>
+
+</html>
